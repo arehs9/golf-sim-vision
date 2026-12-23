@@ -1,0 +1,14 @@
+.venv/
+__pycache__/
+build/
+build-sides/
+dist/
+*-dist/
+mat-check.jpg
+element-check.png
+putt-check.png
+vision-dist/
+*.log
+strip-*.png
+strip-points.npz
+release/
